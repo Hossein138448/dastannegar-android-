@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b18">
+  <meta name="description" content="Lorenzo Rossi — a personal world inspired by Persian legends, ancient wonders and fantasy adventures.">
+  <title>Lorenzo Rossi | A Soul Between Two Worlds</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Lorenzo Rossi home">
+      <span class="brand-mark">𓃭</span>
+      <span><strong>Lorenzo Rossi</strong><small>Dream · Explore · Conquer</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="nav">
+      <a class="active" href="#home">Home</a><a href="#about">About</a><a href="#world">My World</a><a href="#interests">Interests</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light mode">☾</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">A PERSONAL JOURNEY THROUGH LEGENDS</p>
+        <h1>Lorenzo <em>Rossi</em></h1>
+        <div class="ornament"><span></span> ✧ <span></span></div>
+        <h2>A Soul Between Two Worlds</h2>
+        <p class="intro">From the ancient lands of Persia to the endless horizons of imagination.</p>
+        <a class="gold-button" href="#about">Enter my world <b>↗</b></a>
+      </div>
+      <div class="scroll-cue">SCROLL TO EXPLORE <span>↓</span></div>
+      <div class="hero-caption">ANCIENT MYSTERIES · ETERNAL ADVENTURES</div>
+    </section>
+
+    <section class="content-section" id="about">
+      <p class="eyebrow">CHAPTER I</p><h2 class="section-title">Beyond the <em>ordinary</em></h2>
+      <p class="section-text">Welcome to my corner of the universe — a place inspired by Persian history, legendary heroes, forgotten kingdoms and the magic of discovery. Every journey begins with curiosity; every legend begins with a dream.</p>
+      <div class="quote">“The world is wider than the maps we inherit.”</div>
+    </section>
+
+    <section class="content-section world" id="world">
+      <p class="eyebrow">CHAPTER II</p><h2 class="section-title">A world of <em>wonders</em></h2>
+      <div class="cards">
+        <article class="card"><span>𓆃</span><h3>Persian Heritage</h3><p>Echoes of ancient palaces, intricate patterns and the legacy of a remarkable civilization.</p></article>
+        <article class="card"><span>✧</span><h3>Myth & Mystery</h3><p>Mythical guardians, hidden cities and stories that live between history and imagination.</p></article>
+        <article class="card"><span>⚔</span><h3>Adventure</h3><p>New horizons, brave quests and the courage to step into the unknown.</p></article>
+      </div>
+    </section>
+
+    <section class="content-section interests" id="interests">
+      <p class="eyebrow">CHAPTER III</p><h2 class="section-title">Things that <em>inspire me</em></h2>
+      <div class="tags"><span>Fantasy worlds</span><span>Ancient history</span><span>Anime & soundtracks</span><span>Travel</span><span>Art & design</span><span>Mythology</span></div>
+    </section>
+
+    <section class="content-section contact" id="contact">
+      <p class="eyebrow">THE NEXT CHAPTER</p><h2 class="section-title">Stay in <em>touch</em></h2>
+      <p class="section-text">Have a story, idea or adventure to share? Send a message and let the next chapter begin.</p>
+      <a class="gold-button" href="mailto:hello@example.com">Write to me <b>↗</b></a>
+      <p class="small-note">Replace hello@example.com with your own email address before publishing.</p>
+    </section>
+  </main>
+
+  <aside class="music-panel">
+    <div class="music-icon">♫</div>
+    <div class="music-info"><strong>Epic fantasy soundtrack</strong><small id="musicStatus">Choose an audio file you have permission to use</small></div>
+    <label class="audio-button" for="audioFile">Choose music</label>
+    <input id="audioFile" type="file" accept="audio/*" hidden>
+    <audio id="audio" controls preload="none"></audio>
+  </aside>
+
+  <footer><span>© <span id="year"></span> Lorenzo Rossi</span><span>Made of stardust, stories & wonder</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
