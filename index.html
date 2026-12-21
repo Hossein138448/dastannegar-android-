@@ -1,82 +1,92 @@
 <!doctype html>
-<html lang="en">
+<html lang="fa" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080b18">
-  <meta name="description" content="Lorenzo Rossi — a personal world inspired by Persian legends, ancient wonders and fantasy adventures.">
-  <title>Lorenzo Rossi | A Soul Between Two Worlds</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090a10">
+<meta name="description" content="جهان افسانه‌ای و شخصی لورنزو روسی؛ سفری میان تاریخ، اسطوره و خیال.">
+<title>Lorenzo Rossi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="stars" aria-hidden="true"></div>
-  <header class="topbar">
-    <a class="brand" href="#home" aria-label="Lorenzo Rossi home">
-      <span class="brand-mark">𓃭</span>
-      <span><strong>Lorenzo Rossi</strong><small>Dream · Explore · Conquer</small></span>
-    </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
-    <nav id="nav">
-      <a class="active" href="#home">Home</a><a href="#about">About</a><a href="#world">My World</a><a href="#interests">Interests</a><a href="#contact">Contact</a>
-    </nav>
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light mode">☾</button>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-shade"></div>
-      <div class="hero-copy">
-        <p class="eyebrow">A PERSONAL JOURNEY THROUGH LEGENDS</p>
-        <h1>Lorenzo <em>Rossi</em></h1>
-        <div class="ornament"><span></span> ✧ <span></span></div>
-        <h2>A Soul Between Two Worlds</h2>
-        <p class="intro">From the ancient lands of Persia to the endless horizons of imagination.</p>
-        <a class="gold-button" href="#about">Enter my world <b>↗</b></a>
-      </div>
-      <div class="scroll-cue">SCROLL TO EXPLORE <span>↓</span></div>
-      <div class="hero-caption">ANCIENT MYSTERIES · ETERNAL ADVENTURES</div>
-    </section>
-
-    <section class="content-section" id="about">
-      <p class="eyebrow">CHAPTER I</p><h2 class="section-title">Beyond the <em>ordinary</em></h2>
-      <p class="section-text">Welcome to my corner of the universe — a place inspired by Persian history, legendary heroes, forgotten kingdoms and the magic of discovery. Every journey begins with curiosity; every legend begins with a dream.</p>
-      <div class="quote">“The world is wider than the maps we inherit.”</div>
-    </section>
-
-    <section class="content-section world" id="world">
-      <p class="eyebrow">CHAPTER II</p><h2 class="section-title">A world of <em>wonders</em></h2>
-      <div class="cards">
-        <article class="card"><span>𓆃</span><h3>Persian Heritage</h3><p>Echoes of ancient palaces, intricate patterns and the legacy of a remarkable civilization.</p></article>
-        <article class="card"><span>✧</span><h3>Myth & Mystery</h3><p>Mythical guardians, hidden cities and stories that live between history and imagination.</p></article>
-        <article class="card"><span>⚔</span><h3>Adventure</h3><p>New horizons, brave quests and the courage to step into the unknown.</p></article>
-      </div>
-    </section>
-
-    <section class="content-section interests" id="interests">
-      <p class="eyebrow">CHAPTER III</p><h2 class="section-title">Things that <em>inspire me</em></h2>
-      <div class="tags"><span>Fantasy worlds</span><span>Ancient history</span><span>Anime & soundtracks</span><span>Travel</span><span>Art & design</span><span>Mythology</span></div>
-    </section>
-
-    <section class="content-section contact" id="contact">
-      <p class="eyebrow">THE NEXT CHAPTER</p><h2 class="section-title">Stay in <em>touch</em></h2>
-      <p class="section-text">Have a story, idea or adventure to share? Send a message and let the next chapter begin.</p>
-      <a class="gold-button" href="mailto:hello@example.com">Write to me <b>↗</b></a>
-      <p class="small-note">Replace hello@example.com with your own email address before publishing.</p>
-    </section>
-  </main>
-
-  <aside class="music-panel">
-    <div class="music-icon">♫</div>
-    <div class="music-info"><strong>Epic fantasy soundtrack</strong><small id="musicStatus">Choose an audio file you have permission to use</small></div>
-    <label class="audio-button" for="audioFile">Choose music</label>
-    <input id="audioFile" type="file" accept="audio/*" hidden>
-    <audio id="audio" controls preload="none"></audio>
-  </aside>
-
-  <footer><span>© <span id="year"></span> Lorenzo Rossi</span><span>Made of stardust, stories & wonder</span></footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<div class="grain"></div><div class="progress" id="progress"></div>
+<header class="topbar">
+<a class="brand" href="#home"><span class="sigil">𓃭</span><span class="brand-name">Lorenzo Rossi</span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">☰</button>
+<nav id="nav">
+<a href="#home">آغاز</a><a href="#map">نقشه جهان</a><a href="#codex">دانشنامه</a><a href="#story">داستان تعاملی</a><a href="#gallery">نگارخانه</a><a href="#contact">ارتباط</a>
+</nav>
+<button class="sound-toggle" id="soundToggle" title="کنترل موسیقی">♫</button>
+</header>
+<main>
+<section class="hero" id="home">
+<div class="hero-overlay"></div><div class="hero-content">
+<div class="seal">✦ &nbsp; دروازه‌ای میان دو جهان &nbsp; ✦</div>
+<p class="kicker">جهانی از تاریخ، افسانه و خیال</p>
+<h1>Lorenzo Rossi</h1>
+<div class="divider"><i></i> ✧ <i></i></div>
+<h2>هر افسانه، از یک قدم آغاز می‌شود</h2>
+<p class="hero-text">به سرزمینی خوش آمدی که مرز میان واقعیت و اسطوره در آن محو می‌شود؛ جایی برای کشف ناشناخته‌ها، روایت داستان‌ها و ساختن افسانه‌ای تازه.</p>
+<a class="primary-btn" href="#map">ورود به جهان <span>←</span></a>
+</div>
+<div class="hero-bottom"><span>سفری به ژرفای ناشناخته‌ها</span><a href="#about">برای کشف بیشتر پایین برو ↓</a></div>
+<div class="floating-rune rune-one">✧</div><div class="floating-rune rune-two">𓂀</div>
+</section>
+<section class="intro section" id="about">
+<div class="section-mark">فصل نخست</div><h2>میان دو جهان</h2>
+<p class="lead">این‌جا فقط یک وب‌سایت نیست؛ روایتی زنده از کنجکاوی، خیال‌پردازی و شیفتگی به تمدن‌های کهن است.</p>
+<p class="muted">از شکوه ایران باستان تا سرزمین‌های افسانه‌ای، از قهرمانان اسطوره‌ای تا داستان‌هایی که هنوز نوشته نشده‌اند؛ هر گوشه این جهان دعوتی است برای دیدن فراتر از افق.</p>
+<div class="quote">«آن‌که جرئت عبور از مرز ناشناخته‌ها را دارد، افسانه خود را می‌سازد.»</div>
+</section>
+<section class="section map-section" id="map">
+<div class="section-mark">نقشه جهان</div><h2>هفت قلمرو، یک ماجراجویی</h2><p class="muted">نشان هر قلمرو را انتخاب کن تا دروازه آن گشوده شود.</p>
+<div class="map-layout"><div class="map-art" aria-label="نقشه نمادین جهان افسانه‌ای">
+<div class="map-lines"></div>
+<button class="realm-pin p1" data-realm="kingdom"><b>♜</b><span>پادشاهی</span></button>
+<button class="realm-pin p2" data-realm="persia"><b>𓃭</b><span>ایران باستان</span></button>
+<button class="realm-pin p3" data-realm="legends"><b>✧</b><span>سرزمین افسانه‌ها</span></button>
+<button class="realm-pin p4" data-realm="library"><b>▤</b><span>کتابخانه اسرار</span></button>
+<button class="realm-pin p5" data-realm="gallery"><b>❖</b><span>نگارخانه</span></button>
+<button class="realm-pin p6" data-realm="sound"><b>♫</b><span>تالار نوا</span></button>
+<button class="realm-pin p7" data-realm="unknown"><b>؟</b><span>ناشناخته</span></button>
+</div>
+<article class="realm-detail" id="realmDetail"><div class="detail-icon">✦</div><p class="kicker">دروازه انتخاب‌شده</p><h3>جهان در انتظار توست</h3><p>یکی از نشان‌های نقشه را انتخاب کن تا داستان آن قلمرو را ببینی.</p><span class="detail-hint">هر انتخاب، دریچه‌ای تازه است.</span></article>
+</div>
+</section>
+<section class="section codex-section" id="codex">
+<div class="section-mark">کتاب بزرگ</div><h2>دانشنامه اساطیر و تاریخ</h2><p class="muted">در میان نام‌ها و روایت‌های کهن جست‌وجو کن.</p>
+<div class="search-wrap"><span>⌕</span><input id="codexSearch" type="search" placeholder="نام یک قهرمان، پادشاه یا موجود افسانه‌ای را بنویس..."></div>
+<div class="filters" id="filters"><button class="filter active" data-filter="همه">همه</button><button class="filter" data-filter="اسطوره">اسطوره‌ها</button><button class="filter" data-filter="تاریخ">تاریخ</button><button class="filter" data-filter="موجود">موجودات افسانه‌ای</button></div>
+<div class="codex-grid" id="codexGrid">
+<article class="codex-card" data-type="اسطوره" data-search="سیمرغ شاهنامه پرنده دانا"><span>𓅃</span><small>اسطوره</small><h3>سیمرغ</h3><p>پرنده خرد و دانایی در روایت‌های حماسی ایران؛ نمادی از راهنمایی و رهایی.</p></article>
+<article class="codex-card" data-type="اسطوره" data-search="رستم شاهنامه پهلوان زال"><span>⚔</span><small>اسطوره</small><h3>رستم</h3><p>پهلوان نامدار شاهنامه که روایت‌هایش با دلاوری، آزمون و سرنوشت گره خورده است.</p></article>
+<article class="codex-card" data-type="تاریخ" data-search="کوروش بزرگ هخامنشی پادشاه"><span>♛</span><small>تاریخ</small><h3>کوروش بزرگ</h3><p>بنیان‌گذار شاهنشاهی هخامنشی و یکی از چهره‌های برجسته تاریخ جهان باستان.</p></article>
+<article class="codex-card" data-type="اسطوره" data-search="آناهیتا آب ایزدبانوی ایرانی"><span>♧</span><small>اسطوره</small><h3>آناهیتا</h3><p>ایزدبانوی آب‌ها و باروری در سنت‌های ایران باستان، پیوندخورده با پاکی و زندگی.</p></article>
+<article class="codex-card" data-type="موجود" data-search="اژدها اژدهای افسانه‌ای"><span>♨</span><small>موجود افسانه‌ای</small><h3>اژدها</h3><p>موجودی اسطوره‌ای که در فرهنگ‌های گوناگون، نگهبان گنج یا نیرویی ویرانگر است.</p></article>
+<article class="codex-card" data-type="اسطوره" data-search="ضحاک شاهنامه مار دوش"><span>☠</span><small>اسطوره</small><h3>ضحاک</h3><p>پادشاهی اهریمنی در شاهنامه که داستانش نمادی از بیداد و فرجام ستم است.</p></article>
+</div><p class="empty-state" id="emptyState" hidden>چیزی با این مشخصات پیدا نشد.</p>
+</section>
+<section class="section story-section" id="story">
+<div class="section-mark">روایت تعاملی</div><h2>راز پادشاهی گمشده</h2><p class="muted">تصمیم تو مسیر داستان را تغییر می‌دهد. با دقت انتخاب کن.</p>
+<div class="story-box"><div class="story-top"><span>روایت شماره ۰۱</span><span id="storyStep">گام ۱ از ۳</span></div><div class="story-symbol" id="storySymbol">⌁</div><h3 id="storyTitle">دروازه خاموش</h3><p id="storyText">در دل کوهستانی فراموش‌شده، دروازه‌ای سنگی پس از هزار سال پدیدار شده است. سه نشانه بر آن می‌درخشد و صدایی از ژرفای تاریکی تو را فرامی‌خواند. کدام راه را انتخاب می‌کنی؟</p><div class="choices" id="choices"><button data-choice="temple">ورود به نیایشگاه ممنوعه</button><button data-choice="warrior">دنبال کردن رد جنگجوی کهن</button><button data-choice="secret">گشودن راز نشانه‌ها</button></div><div class="story-footer"><span id="storyOutcome">هر انتخاب، سرنوشت تازه‌ای می‌سازد.</span><button class="text-btn" id="restartStory">آغاز دوباره ↺</button></div></div>
+</section>
+<section class="section quest-section" id="quests">
+<div class="section-mark">دفتر ماجراجو</div><h2>مأموریت‌ها و دستاوردها</h2><p class="muted">با کشف قلمروها و خواندن روایت‌ها، تجربه جمع کن.</p>
+<div class="level-panel"><div><small>رتبه ماجراجو</small><h3 id="rank">جوینده ناشناخته‌ها</h3><p><span id="xp">۰</span> امتیاز تجربه</p></div><div class="level-seal"><strong id="level">۱</strong><small>سطح</small></div></div>
+<div class="xp-track"><span id="xpBar"></span></div>
+<div class="quest-list"><div class="quest"><span>✧</span><div><b>نقشه را کاوش کن</b><small>باز کردن یک قلمرو</small></div><button data-quest="map">انجام شد</button></div><div class="quest"><span>▤</span><div><b>دانش کهن را بجوی</b><small>جست‌وجو در دانشنامه</small></div><button data-quest="codex">انجام شد</button></div><div class="quest"><span>⚔</span><div><b>سرنوشت را انتخاب کن</b><small>پیش بردن داستان تعاملی</small></div><button data-quest="story">انجام شد</button></div></div>
+<p class="tiny-note">پیشرفت روی همین مرورگر ذخیره می‌شود.</p>
+</section>
+<section class="section gallery-section" id="gallery">
+<div class="section-mark">نگارخانه</div><h2>تصاویری از جهان خیال</h2><p class="muted">پنجره‌هایی به سوی سرزمین‌های دوردست.</p>
+<div class="gallery-grid"><div class="gallery-tile tile-one"><span>۱</span><b>سرزمین‌های گمشده</b></div><div class="gallery-tile tile-two"><span>۲</span><b>شکوه تمدن کهن</b></div><div class="gallery-tile tile-three"><span>۳</span><b>دروازه ناشناخته</b></div></div>
+</section>
+<section class="section contact-section" id="contact"><div class="section-mark">پایان یک آغاز</div><h2>روایتت را به اشتراک بگذار</h2><p class="muted">هر پیام می‌تواند آغاز فصلی تازه باشد.</p><a class="primary-btn" href="mailto:hello@example.com">فرستادن پیام <span>←</span></a><p class="tiny-note">برای فعال شدن ارتباط، نشانی ایمیل نمونه را در فایل اصلی سایت تغییر بده.</p></section>
+</main>
+<aside class="music-dock"><span class="music-note">♫</span><div class="music-label"><b>موسیقی این جهان</b><small id="musicStatus">برای انتخاب موسیقی، فایل خودت را اضافه کن</small></div><label for="audioFile" class="audio-pick">انتخاب آهنگ</label><input id="audioFile" type="file" accept="audio/*" hidden><audio id="audio" controls preload="none"></audio></aside>
+<div class="toast" id="toast" role="status"></div>
+<footer><span>© <b id="year"></b> Lorenzo Rossi</span><span>ساخته‌شده از افسانه، خیال و ستاره‌ها</span><button id="secretTrigger" aria-label="راز پنهان">✧</button></footer>
+<script src="script.js"></script>
+</body></html>
